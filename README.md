@@ -1,6 +1,6 @@
 # The Little Book of Rust Books
 
-A catalogue of Rust mdbooks.
+A catalogue of free Rust mdbooks.
 
 ## Pull Requests
 
